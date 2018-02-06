@@ -1,5 +1,5 @@
 配置Docker Alpine用到的参数
-``
+`
 docker run -it -p 80:80 alpine
 apk add  --no-cache --virtual .build-deps \
 coreutils \
@@ -73,4 +73,4 @@ automake \
 m4 \
 autoconf \
 ;
-``
+`
